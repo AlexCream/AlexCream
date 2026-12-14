@@ -1,0 +1,46 @@
+# Alejandro Contreras Gómez
+
+**Backend developer (Go) · Systems Engineer** from Baja California Sur, México.
+I build APIs and the infrastructure behind them, and I like taking a project from an empty repo to production.
+
+- B.S. in Computer Systems Engineering — ITS Ciudad Constitución (TecNM), graduating Feb 2027
+- Led a 4-person team that rebuilt a stalled tourism platform from scratch and shipped it to production in 5 months
+- Currently learning: CI/CD with GitHub Actions, cloud deployment, data pipelines
+- **Open to junior backend / data roles: remote or in Baja California Sur**
+
+## Tech stack
+
+**Backend:** Go · REST · OpenAPI · JWT/JWKS · PostgreSQL · PostGIS · Redis
+**Infra:** Docker · Docker Compose · Nginx · Linux
+**Frontend & mobile:** TypeScript · React · React Native · Expo
+**Data:** Python · pandas · numpy · SQLite · Jupyter
+**Also:** C++ (Flex/Bison) · MicroPython · ESP32
+
+## Featured projects
+
+### Heritage-tourism platform (in production) — [live site](https://comondurismo.cdconstitucion.tecnm.mx)
+Three independent Go services (identity, content, monitoring), each with its own PostgreSQL database, plus a web app, an admin panel and an offline-capable Android app built by a team of 4.
+- Ed25519-signed JWTs verified via JWKS; cross-service events with the transactional outbox pattern
+- Geospatial search with PostGIS · media on S3-compatible storage · Docker Compose behind Nginx
+- **p95 of 36.6 ms on the catalog, 500 concurrent virtual users with zero errors**
+- I led the team and wrote the entire backend (~66k lines of Go, 111 test files)
+
+### SKPP — a compiler for my own language
+A full compiler in C++17: Flex/Bison parser → AST → semantic analysis → three-address code → MIPS assembly. Ships with its own desktop IDE.
+
+### Gesture-controlled car with on-device AI
+A neural network running **on an ESP32** classifies hand gestures from an MPU-6050 sensor and drives an RC car over Bluetooth LE.
+
+### Teachess — a chess tutor for the desktop
+Go + Wails + React app that plays against you with Stockfish, grades every move and explains your mistakes. Includes 5,500+ puzzles and interactive lessons.
+
+### darkyEconomic — personal finance mobile app
+React Native + Expo Router + TypeScript, Firebase authentication, Android build with EAS.
+
+## Certifications
+Cisco CCNA: Introduction to Networks · CCNA: Switching, Routing & Wireless Essentials · Cisco Introduction to Data Science · IBM AI Fundamentals · IBM Cybersecurity Fundamentals — [Credly](https://www.credly.com/users/alejandro-contreras-gomez)
+
+## Contact
+[Credly](https://www.credly.com/users/alejandro-contreras-gomez)
+
+Languages: Español (native) · English (advanced)
