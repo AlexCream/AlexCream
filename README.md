@@ -25,6 +25,9 @@ Three independent Go services (identity, content, monitoring), each with its own
 - **p95 of 36.6 ms on the catalog, 500 concurrent virtual users with zero errors**
 - I led the team and wrote the entire backend (~66k lines of Go, 111 test files)
 
+### [Darky](https://github.com/AlexCream/darky-social-backend) — blogging social network (team project)
+Main contributor to the Go REST API (71 of 133 commits): feed by tags and followed users, posts and drafts, followers, reactions, bookmarks and moderation, with MySQL and MongoDB.
+
 ### SKPP — a compiler for my own language
 A full compiler in C++17: Flex/Bison parser → AST → semantic analysis → three-address code → MIPS assembly. Ships with its own desktop IDE.
 
