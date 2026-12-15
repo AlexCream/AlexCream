@@ -45,6 +45,6 @@ React Native + Expo Router + TypeScript, Firebase authentication, Android build 
 Cisco CCNA: Introduction to Networks · CCNA: Switching, Routing & Wireless Essentials · Cisco Introduction to Data Science · IBM AI Fundamentals · IBM Cybersecurity Fundamentals — [Credly](https://www.credly.com/users/alejandro-contreras-gomez)
 
 ## Contact
-[Credly](https://www.credly.com/users/alejandro-contreras-gomez)
+[LinkedIn](https://www.linkedin.com/in/contreras-gomez-alejandro-2a02b32b7/) · [Credly](https://www.credly.com/users/alejandro-contreras-gomez)
 
 Languages: Español (native) · English (advanced)
