@@ -24,6 +24,7 @@ Three independent Go services (identity, content, monitoring), each with its own
 - Geospatial search with PostGIS · media on S3-compatible storage · Docker Compose behind Nginx
 - **p95 of 36.6 ms on the catalog, 500 concurrent virtual users with zero errors**
 - I led the team and wrote the entire backend (~66k lines of Go, 111 test files)
+- Code: [go-identity-service](https://github.com/AlexCream/go-identity-service) · [go-content-service](https://github.com/AlexCream/go-content-service) · [go-monitoring-service](https://github.com/AlexCream/go-monitoring-service)
 
 ### [Darky](https://github.com/AlexCream/darky-social-backend) — blogging social network (team project)
 Main contributor to the Go REST API (71 of 133 commits): feed by tags and followed users, posts and drafts, followers, reactions, bookmarks and moderation, with MySQL and MongoDB.
