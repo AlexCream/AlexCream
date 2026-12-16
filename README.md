@@ -24,21 +24,21 @@ Three independent Go services (identity, content, monitoring), each with its own
 - Geospatial search with PostGIS · media on S3-compatible storage · Docker Compose behind Nginx
 - **p95 of 36.6 ms on the catalog, 500 concurrent virtual users with zero errors**
 - I led the team and wrote the entire backend (~66k lines of Go, 111 test files)
-- Code: [go-identity-service](https://github.com/AlexCream/go-identity-service) · [go-content-service](https://github.com/AlexCream/go-content-service) · [go-monitoring-service](https://github.com/AlexCream/go-monitoring-service)
+- Code: [go-identity-service](https://github.com/AlexCream/go-identity-service) · [go-content-service](https://github.com/AlexCream/go-content-service) · [go-monitoring-service](https://github.com/AlexCream/go-monitoring-service) · [tourism-platform-app](https://github.com/AlexCream/tourism-platform-app) (web and mobile client)
 
 ### [Darky](https://github.com/AlexCream/darky-social-backend) — blogging social network (team project)
 Main contributor to the Go REST API (71 of 133 commits): feed by tags and followed users, posts and drafts, followers, reactions, bookmarks and moderation, with MySQL and MongoDB.
 
-### SKPP — a compiler for my own language
+### [SKPP](https://github.com/AlexCream/skpp-lang) — a compiler for my own language
 A full compiler in C++17: Flex/Bison parser → AST → semantic analysis → three-address code → MIPS assembly. Ships with its own desktop IDE.
 
-### Gesture-controlled car with on-device AI
+### [Gesture-controlled car with on-device AI](https://github.com/AlexCream/gesture-car-esp32)
 A neural network running **on an ESP32** classifies hand gestures from an MPU-6050 sensor and drives an RC car over Bluetooth LE.
 
-### Teachess — a chess tutor for the desktop
+### [Teachess](https://github.com/AlexCream/teachess) — a chess tutor for the desktop
 Go + Wails + React app that plays against you with Stockfish, grades every move and explains your mistakes. Includes 5,500+ puzzles and interactive lessons.
 
-### darkyEconomic — personal finance mobile app
+### [darkyEconomic](https://github.com/AlexCream/darkyEconomic) — personal finance mobile app
 React Native + Expo Router + TypeScript, Firebase authentication, Android build with EAS.
 
 ## Certifications
