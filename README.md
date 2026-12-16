@@ -39,7 +39,7 @@ A neural network running **on an ESP32** classifies hand gestures from an MPU-60
 Go + Wails + React app that plays against you with Stockfish, grades every move and explains your mistakes. Includes 5,500+ puzzles and interactive lessons.
 
 ### [darkyEconomic](https://github.com/AlexCream/darkyEconomic) — personal finance mobile app
-React Native + Expo Router + TypeScript, Firebase authentication, Android build with EAS.
+100% local: React Native + Expo Router + TypeScript + SQLite, on-device accounts with hashed passwords, Android build with EAS.
 
 ## Certifications
 Cisco CCNA: Introduction to Networks · CCNA: Switching, Routing & Wireless Essentials · Cisco Introduction to Data Science · IBM AI Fundamentals · IBM Cybersecurity Fundamentals — [Credly](https://www.credly.com/users/alejandro-contreras-gomez)
